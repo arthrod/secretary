@@ -18,4 +18,4 @@ def send_markdown_msg(message: str, robot_id: str):
         }
     }
 
-    requests.post(url, json=data)
+    requests.post(url, json=data, timeout=60)
